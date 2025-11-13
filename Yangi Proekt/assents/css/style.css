@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+header nav  a {
+    text-decoration: none;
+    font-size: 15px;
+    font-family: sans-serif;
+    color: #ffffff;
+
+}
+.ge{
+    position: relative;
+    text-decoration: none;
+    left: 800px;
+    top: 2px;
+    padding: 50px;
+}
+
+
+    #s::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 40px;               /* yozuvdan 10px pastda */
+      width: 55px;
+      left: 48px;
+      height: 2px;
+      background: transparent;     /* avval ko‘rinmaydi */
+    }
+
+    #s:hover::after {
+      background: rgb(72, 72, 255); /* hover bo‘lganda ko‘k chiqadi */
+    }
+     #s1::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 20px;               /* yozuvdan 10px pastda */
+      width: 100px;
+      left: 45px;
+      top: 75px;
+      height: 2px;
+      background: transparent;     /* avval ko‘rinmaydi */
+    }
+
+    #s1:hover::after {
+      background: rgb(72, 72, 255); /* hover bo‘lganda ko‘k chiqadi */
+    }
+     #s2::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 40px;               /* yozuvdan 10px pastda */
+      width: 70px;
+      left: 45px;
+      height: 2px;
+      background: transparent;     /* avval ko‘rinmaydi */
+    }
+
+    #s2:hover::after {
+      background: rgb(72, 72, 255); /* hover bo‘lganda ko‘k chiqadi */
+    }
+     #s4::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 40px;               /* yozuvdan 10px pastda */
+      width: 75px;
+      left: 45px;
+      height: 2px;
+      background: transparent;     /* avval ko‘rinmaydi */
+    }
+
+    #s4:hover::after {
+      background: rgb(72, 72, 255); /* hover bo‘lganda ko‘k chiqadi */
+    }
+     #s3::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 40px;               /* yozuvdan 10px pastda */
+      width: 55px;
+      left: 45px;
+      height: 2px;
+      background: transparent;     /* avval ko‘rinmaydi */
+    }
+
+    #s3:hover::after {
+      background: rgb(72, 72, 255); /* hover bo‘lganda ko‘k chiqadi */
+    }
+.icon{
+    position: relative;
+    left: 1500px;
+    top: -65px;
+    font-size: 15px;
+    color: black;
+}
+/* .ke {
+    font-size: 16px;
+    background: #4c4c4c;
+    padding: 5px;
+    width: 20px;
+} */
+ #s2{
+  position: relative;
+  left: 1050px;
+  top: -32px;
+ }
+ .sef{
+  background-color: #444 ;
+  height: 60px;
+    border: 1px solid #444;
+ }
+ .fg{
+  background-color: #212121;
+  width: 200px;
+  height: 60px;
+  position: relative;
+  top: -39px;
+  left: 200px;
+      color: #9B9B9B;
+      
+    font-family: 'Open Sans', sans-serif;
+
+ }
+  .fg :nth-child(2){
+    position: relative;
+    left: 60px;
+    top: 5px;
+  }
+  .fg :nth-child(1){
+    position: relative;
+    top: 22px;
+    left: 30px;
+  }
+  .sef #d1{
+    position: relative;
+    left: 500px;
+  }
